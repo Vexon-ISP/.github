@@ -10,9 +10,8 @@
 </p>
 
 <p align="center">
-  <!-- TODO: preencher com o site e e-mail oficiais da Vexon -->
-  <a href="https://vexon.example">Website</a> &middot;
-  <a href="mailto:contact@vexon.example">Contato</a>
+  <a href="https://vexon.com.br">Website</a> &middot;
+  <a href="mailto:contato@vexon.com.br">Contato</a>
 </p>
 
 ---
