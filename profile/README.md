@@ -1,30 +1,29 @@
 <p align="center">
-  <!-- TODO: substituir pela logo oficial da Vexon ISP -->
-  <img src="https://placehold.co/120x120?text=Vexon" width="120" alt="Vexon ISP" />
+  <img src="https://raw.githubusercontent.com/Vexon-ISP/.github/main/profile/vexon.png" width="480" alt="Vexon" />
 </p>
 
-<h1 align="center">Vexon ISP</h1>
+<h1 align="center">Vexon</h1>
 
 <p align="center">
-  <strong>Connectivity, Delivered</strong><br/>
-  Internet service provider infrastructure — reliable, secure and high-performance connectivity.
+  <strong>Sistema para provedores de internet</strong><br/>
+  Agilidade para quem conecta o mundo.
 </p>
 
 <p align="center">
-  <!-- TODO: preencher com o site e e-mail oficiais da Vexon ISP -->
+  <!-- TODO: preencher com o site e e-mail oficiais da Vexon -->
   <a href="https://vexon.example">Website</a> &middot;
-  <a href="mailto:contact@vexon.example">Contact</a>
+  <a href="mailto:contact@vexon.example">Contato</a>
 </p>
 
 ---
 
-### About
+### Sobre
 
-Vexon ISP builds and operates network infrastructure that delivers fast, reliable
-and secure internet connectivity to homes and businesses.
+A Vexon desenvolve software para provedores de internet (ISPs), oferecendo
+agilidade na gestão e na operação de quem conecta o mundo.
 
 ---
 
 <p align="center">
-  <sub>&copy; 2026 Vexon ISP. All rights reserved.</sub>
+  <sub>&copy; 2026 Vexon. Todos os direitos reservados.</sub>
 </p>
